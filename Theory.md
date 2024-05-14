@@ -1,0 +1,1 @@
+Work Function: Fundamentals, Measurement, Calculation, Engineering, and Applications: [https://link.aps.org/accepted/10.1103/PhysRevApplied.19.037001](https://link.aps.org/accepted/10.1103/PhysRevApplied.19.037001)
